@@ -1,5 +1,7 @@
 # SpendWise – Expense Tracker & Analytics Dashboard
 
+🔗 Live Project: https://spendwise-frontend-hzxv.onrender.com/
+
 SpendWise is a full-stack expense tracking application that helps users manage their daily expenses, organize transactions, and analyze their spending habits through an interactive dashboard.
 
 ### Features
